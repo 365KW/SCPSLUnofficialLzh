@@ -9,7 +9,7 @@
 滅 MTF
 滅 格物員
 滅 異常
-門封鎖數: [LOCKED_NUM] <size=25>右擊解諸門鎖</size>
+門禁之數: [LOCKED_NUM] <size=25>右擊松諸門禁</size>
 一般交互
 君乃受攻！
 發電機方位已示於圖
